@@ -9,6 +9,7 @@ resource "azurerm_public_ip" "this" {
   resource_group_name = data.azurerm_resource_group.this.name
   location            = var.location != "" ? var.location : data.azurerm_resource_group.this.location
   allocation_method   = var.allocation_method
+  edge_zone           = var.edge_zone != "" ? var.edge_zone : null
 
   sku      = var.sku
   sku_tier = var.sku_tier

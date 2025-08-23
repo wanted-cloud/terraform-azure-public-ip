@@ -55,6 +55,14 @@ Type: `string`
 
 Default: `"Dynamic"`
 
+### <a name="input_edge_zone"></a> [edge\_zone](#input\_edge\_zone)
+
+Description: An edge zones to associate with the public IP address.
+
+Type: `string`
+
+Default: `""`
+
 ### <a name="input_location"></a> [location](#input\_location)
 
 Description: The location in which to create the public IP address, blank value defaults to resource group location.

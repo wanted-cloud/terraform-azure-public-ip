@@ -37,3 +37,9 @@ variable "allocation_method" {
   type        = string
   default     = "Dynamic"
 }
+
+variable "edge_zone" {
+  description = "An edge zones to associate with the public IP address."
+  type        = string
+  default     = ""
+}
