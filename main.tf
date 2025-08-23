@@ -16,6 +16,8 @@ resource "azurerm_public_ip" "this" {
 
   tags = merge(local.metadata.tags, var.tags)
 
+  zones = var.zones != [] ? var.zones : null
+
   timeouts {
     create = try(
       local.metadata.resource_timeouts["azurerm_public_ip"]["create"],

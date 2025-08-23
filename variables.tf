@@ -39,7 +39,13 @@ variable "allocation_method" {
 }
 
 variable "edge_zone" {
-  description = "An edge zones to associate with the public IP address."
+  description = "An edge zone to associate with the public IP address."
   type        = string
   default     = ""
+}
+
+variable "zones" {
+  description = "A list of availability zones in which to allocate the Public IP address."
+  type        = list(string)
+  default     = []
 }

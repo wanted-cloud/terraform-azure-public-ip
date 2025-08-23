@@ -57,7 +57,7 @@ Default: `"Dynamic"`
 
 ### <a name="input_edge_zone"></a> [edge\_zone](#input\_edge\_zone)
 
-Description: An edge zones to associate with the public IP address.
+Description: An edge zone to associate with the public IP address.
 
 Type: `string`
 
@@ -120,6 +120,14 @@ Description: A mapping of tags to assign to the resource.
 Type: `map(string)`
 
 Default: `{}`
+
+### <a name="input_zones"></a> [zones](#input\_zones)
+
+Description: A list of availability zones in which to allocate the Public IP address.
+
+Type: `list(string)`
+
+Default: `[]`
 
 ## Outputs
 
